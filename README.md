@@ -1,18 +1,67 @@
-# 💫 About Me:
-🔭 I’m currently working on  <br>- AI-powered systems like **EcoTrace (Supply Chain Risk Engine)**  <br>- **PayFlow** – a multi-gateway payment routing engine  <br>- LLM-based pipelines with RAG + embeddings  <br><br>👯 I’m looking to collaborate on  <br>- AI/ML + LLM-based real-world products  <br>- Backend-heavy systems (FastAPI, Node.js)  <br>- Startup or hackathon-level impactful builds  <br><br>🤝 I’m looking for help with  <br>- Scaling distributed systems  <br>- Advanced system design (production-grade)  <br>- Improving low-latency architectures  <br><br>🌱 I’m currently learning  <br>- Advanced **System Design & Distributed Systems**  <br>- Optimization in **LLM pipelines (RAG, Agents)**  <br>- High-performance backend engineering  <br><br>💬 Ask me about  <br>- FastAPI, Node.js, backend architecture  <br>- LLMs, RAG pipelines, prompt engineering  <br>- Building real-world AI products  <br><br>⚡ Fun fact  <br>- I optimize systems for milliseconds… and still feel it's slow 😄  
+<div align="center">
 
+# Hi, I'm Sahil Kumar Sahu 👋
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sahil-kumar-sahu-62a4b0332) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sahil.sahu4102@gmail.com) 
+**CS Undergrad · Backend, Retrieval & Applied AI**
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=flat&logo=kotlin&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=flat&logo=dribbble&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=flat&logo=framer&logoColor=blue) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=sahilsahu4102&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=sahilsahu4102&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=sahilsahu4102&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+📍 Amaravati, India · 🎓 B.Tech CSE @ VIT-AP (CGPA 9.01, 2024–2028)
 
----
-[![](https://visitcount.itsvg.in/api?id=sahilsahu4102&icon=0&color=0)](https://visitcount.itsvg.in)
+Building + Learning + Shipping
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
+
+## About
+
+- 🔭 Building RAG, data-pipeline and full-stack projects, mostly measured end to end (eval sets, tracing, CI gates)
+- 🚀 Shipped **VERDE** (verdee.online) to production during the AARC Code for Compassion pre-accelerator program
+- 🧩 Open-source: 2 merged PRs to [ai-job-search](https://github.com/MadsLorentzen/ai-job-search) (44k+ stars), plus a bug report fixed upstream in freehire
+- 🏆 Post-a-thon Hackathon Finalist (top 5 of 90+ teams)
+- 💼 Looking for paid internships (remote, or Bengaluru / Hyderabad / Mumbai / Chennai / Pune)
+
+## Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**RAGScope**](https://github.com/sahilsahu4102/ragscope) | Self-hosted RAG retrieval and ranking service with an offline eval harness. NDCG@10 0.18 → 0.90, query latency 117 s → 8 s, found by tracing | Python, FastAPI, pgvector, PyTorch, OpenTelemetry |
+| [**EcoTrace**](https://github.com/sahilsahu4102/EcoTrace-Risk-Engine) · [demo](https://eco-trace-risk-engine.vercel.app) | Multi-source pipeline with an explainable 0–100 deforestation risk score per company. 105 tests in CI | Python, asyncio, FastAPI, Next.js |
+| [**JobTrackr**](https://github.com/sahilsahu4102/JobTrackr) | AI job-application tracker: paste a URL, get structured fields and a resume-fit score | React 19, TypeScript, Express, MongoDB |
+| [**AgniDrishti**](https://github.com/sahilsahu4102/AgniDrishti) | Triages NASA FIRMS fire alerts into dispatch / verify / log: 64% fewer dispatches in a 10,314-alert replay | Python, YOLO, OpenCV, FastAPI |
+| [**Dhwani**](https://github.com/Hogwarts-coder10/Dhwani-ECS) | Edge-ML grain-insect detector on a Raspberry Pi (team of 6) | Python, scikit-learn, Raspberry Pi |
+
+## Tech stack
+
+| | |
+|---|---|
+| **Languages** | Python, Java, TypeScript/JavaScript, SQL, C++, Kotlin |
+| **ML & AI** | PyTorch, Hugging Face, scikit-learn, RAG, hybrid search, cross-encoder reranking |
+| **Backend** | FastAPI, Node.js/Express, REST, asyncio, Docker, GitHub Actions |
+| **Frontend** | React, Next.js, Tailwind CSS, Jetpack Compose |
+| **Databases** | PostgreSQL/pgvector, Supabase, MongoDB, SQLite, MySQL |
+| **Tools** | VS Code, Git, Claude Code |
+
+<div align="center">
+<img width="100%" src="https://streak-stats.demolab.com/?user=sahilsahu4102&hide_border=true&background=0A101F&stroke=22D3EE&ring=A78BFA&fire=10B981&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&titleColor=22D3EE&card_width=1180" alt="streak" />
+<br/>
+<!-- Uncomment after deploying your github-readme-stats on Vercel and replacing YOUR-INSTANCE
+<img width="49%" src="https://YOUR-INSTANCE.vercel.app/api?username=sahilsahu4102&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=94A3B8&bg_color=0A101F&card_width=500" alt="stats" />
+<img width="49%" src="https://YOUR-INSTANCE.vercel.app/api/top-langs/?username=sahilsahu4102&layout=compact&langs_count=8&hide_border=true&title_color=22D3EE&text_color=94A3B8&bg_color=0A101F&card_width=500" alt="top langs" />
+-->
+</div>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilsahu4102/sahilsahu4102/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sahilsahu4102/sahilsahu4102/output/github-snake.svg" />
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/sahilsahu4102/sahilsahu4102/output/github-snake.svg" />
+</picture>
+</div>
+
+<br/>
+
+<div align="center">
+<a href="https://linkedin.com/in/sahil-kumar-sahu-62a4b0332"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+&nbsp;&nbsp;
+<a href="https://portfolio20-pied-gamma.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0A101F?style=for-the-badge&logo=vercel&logoColor=22D3EE&labelColor=0A101F" alt="Portfolio" /></a>
+&nbsp;&nbsp;
+<a href="mailto:sahil.sahu4102@gmail.com"><img src="https://img.shields.io/badge/Email-0A101F?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=0A101F" alt="Email" /></a>
+</div>
