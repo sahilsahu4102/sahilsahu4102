@@ -1,13 +1,9 @@
 <div align="center">
-
-# Hi, I'm Sahil Kumar Sahu 👋
-
-**CS Undergrad · Backend, Retrieval & Applied AI**
-
-📍 Amaravati, India · 🎓 B.Tech CSE @ VIT-AP (CGPA 9.01, 2024–2028)
-
-Building + Learning + Shipping
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilsahu4102/sahilsahu4102/main/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sahilsahu4102/sahilsahu4102/main/light.svg">
+  <img alt="Sahil Kumar Sahu" src="https://raw.githubusercontent.com/sahilsahu4102/sahilsahu4102/main/light.svg">
+</picture>
 </div>
 
 ## About
